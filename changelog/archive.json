@@ -3,6 +3,24 @@
   "product": "gyroflow-niyien",
   "entries": [
     {
+      "version": "1.7.0-ni.177",
+      "tag": "run-44992072809",
+      "published_at": "2026-11-22T08:35:35Z",
+      "changelog": "1. Fixed rolling shutter issues on Canon and Panasonic\n2. Improved sync accuracy",
+      "changelogs": {
+        "zh": "1. 修复佳能和松下卷帘快门异常\n2. 优化同步精度",
+        "en": "1. Fixed rolling shutter issues on Canon and Panasonic\n2. Improved sync accuracy",
+        "ja": "1. Canon と Panasonic のローリングシャッター異常を修正\n2. 同期精度を改善",
+        "ko": "1. Canon 및 Panasonic 롤링 셔터 이상 수정\n2. 동기화 정확도 개선",
+        "de": "1. Rolling-Shutter-Fehler bei Canon und Panasonic behoben\n2. Sync-Genauigkeit verbessert",
+        "fr": "1. Correction des anomalies de rolling shutter sur Canon et Panasonic\n2. Amélioration de la précision de synchronisation",
+        "es": "1. Corregida la anomalía de rolling shutter en Canon y Panasonic\n2. Mejorada la precisión de sincronización",
+        "ru": "1. Исправлена работа rolling shutter на Canon и Panasonic\n2. Повышена точность синхронизации",
+        "pt": "1. Corrigida a anomalia de rolling shutter em Canon e Panasonic\n2. Melhorada a precisão de sincronização"
+      },
+      "recommended": true
+    },
+    {
       "version": "1.7.0-ni.176",
       "tag": "run-44709151956",
       "published_at": "2026-11-20T13:12:02Z",
