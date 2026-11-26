@@ -3,6 +3,24 @@
   "product": "gyroflow-niyien",
   "entries": [
     {
+      "version": "1.7.0-ni.178",
+      "tag": "run-45614061230",
+      "published_at": "2026-11-26T00:32:16Z",
+      "changelog": "1. Fixed an issue where export failed on some AMD GPUs",
+      "changelogs": {
+        "zh": "1. 修复部分amd显卡无法导出的问题",
+        "en": "1. Fixed an issue where export failed on some AMD GPUs",
+        "ja": "1. 一部のAMD GPUでエクスポートできない問題を修正",
+        "ko": "1. 일부 AMD GPU에서 내보내기가 되지 않던 문제 수정",
+        "de": "1. Problem behoben, bei dem der Export auf einigen AMD-Grafikkarten fehlschlug",
+        "fr": "1. Correction d'un problème empêchant l'export sur certaines cartes graphiques AMD",
+        "es": "1. Corregido un problema que impedía exportar en algunas GPU AMD",
+        "ru": "1. Исправлена проблема, из-за которой экспорт не работал на некоторых видеокартах AMD",
+        "pt": "1. Corrigido o problema que impedia a exportação em algumas GPUs AMD"
+      },
+      "recommended": true
+    },
+    {
       "version": "1.7.0-ni.177",
       "tag": "run-44992072809",
       "published_at": "2026-11-22T08:35:35Z",
