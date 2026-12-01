@@ -3,6 +3,24 @@
   "product": "gyroflow-niyien",
   "entries": [
     {
+      "version": "1.7.0-ni.179",
+      "tag": "run-46569204522",
+      "published_at": "2026-12-01T05:44:17Z",
+      "changelog": "1. Fixed some BRAW parsing errors\n2. Fixed CapCut crash issue\n3. Improved translation stabilization",
+      "changelogs": {
+        "zh": "1. 修复部分BRAW解析错误\n2. 修复剪映闪退问题\n3. 优化位移防抖",
+        "en": "1. Fixed some BRAW parsing errors\n2. Fixed CapCut crash issue\n3. Improved translation stabilization",
+        "ja": "1. 一部のBRAW解析エラーを修正\n2. CapCutのクラッシュ問題を修正\n3. 並進方向のスタビライズを最適化",
+        "ko": "1. 일부 BRAW 파싱 오류 수정\n2. CapCut 크래시 문제 수정\n3. 이동(translation) 스태빌라이즈 개선",
+        "de": "1. Einige BRAW-Parsing-Fehler behoben\n2. CapCut-Absturzproblem behoben\n3. Translationsstabilisierung optimiert",
+        "fr": "1. Correction de certaines erreurs d'analyse BRAW\n2. Correction du plantage de CapCut\n3. Optimisation de la stabilisation en translation",
+        "es": "1. Corregidos algunos errores de análisis de BRAW\n2. Corregido el cierre inesperado de CapCut\n3. Optimizada la estabilización de traslación",
+        "ru": "1. Исправлены некоторые ошибки разбора BRAW\n2. Исправлено падение CapCut\n3. Оптимизирована стабилизация смещения",
+        "pt": "1. Corrigidos alguns erros de análise de BRAW\n2. Corrigido o crash do CapCut\n3. Otimizada a estabilização de translação"
+      },
+      "recommended": true
+    },
+    {
       "version": "1.7.0-ni.178",
       "tag": "run-45614061230",
       "published_at": "2026-11-26T00:32:16Z",
