@@ -3,6 +3,24 @@
   "product": "gyroflow-niyien",
   "entries": [
     {
+      "version": "1.7.0-ni.180",
+      "tag": "run-48227618445",
+      "published_at": "2026-12-09T06:11:18Z",
+      "changelog": "1. Optimized iOS export speed\n2. Improved support for older DaVinci Resolve versions (bug fix)\n3. Fixed bug with chunked loading of R3D files over 2GB\n4. Added Protobuf format\n5. Fixed other bugs",
+      "changelogs": {
+        "zh": "1. 优化IOS导出速度\n2. 优化达芬奇旧版本支持bug\n3. 修复R3D超过2GB分次加载的bug\n4. 增加Protobuf格式\n5. 修复其他bug",
+        "en": "1. Optimized iOS export speed\n2. Improved support for older DaVinci Resolve versions (bug fix)\n3. Fixed bug with chunked loading of R3D files over 2GB\n4. Added Protobuf format\n5. Fixed other bugs",
+        "ja": "1. iOSの書き出し速度を最適化\n2. DaVinci Resolve旧バージョン対応のバグを改善\n3. 2GBを超えるR3Dの分割読み込みのバグを修正\n4. Protobuf形式を追加\n5. その他のバグを修正",
+        "ko": "1. iOS 내보내기 속도 최적화\n2. DaVinci Resolve 구버전 지원 버그 개선\n3. 2GB를 초과하는 R3D 분할 로딩 버그 수정\n4. Protobuf 형식 추가\n5. 기타 버그 수정",
+        "de": "1. iOS-Exportgeschwindigkeit optimiert\n2. Unterstützung älterer DaVinci-Resolve-Versionen verbessert (Bugfix)\n3. Bug beim segmentierten Laden von R3D-Dateien über 2 GB behoben\n4. Protobuf-Format hinzugefügt\n5. Weitere Bugs behoben",
+        "fr": "1. Optimisation de la vitesse d’exportation iOS\n2. Amélioration de la prise en charge des anciennes versions de DaVinci Resolve (correctif)\n3. Correction du bug de chargement par segments des fichiers R3D de plus de 2 Go\n4. Ajout du format Protobuf\n5. Correction d’autres bugs",
+        "es": "1. Optimizada la velocidad de exportación en iOS\n2. Mejorada la compatibilidad con versiones antiguas de DaVinci Resolve (corrección de bug)\n3. Corregido el bug de carga por fragmentos de archivos R3D de más de 2 GB\n4. Añadido el formato Protobuf\n5. Corregidos otros bugs",
+        "ru": "1. Оптимизирована скорость экспорта в iOS\n2. Улучшена поддержка старых версий DaVinci Resolve (исправление бага)\n3. Исправлен баг пофрагментной загрузки R3D-файлов размером более 2 ГБ\n4. Добавлен формат Protobuf\n5. Исправлены другие баги",
+        "pt": "1. Velocidade de exportação no iOS otimizada\n2. Suporte a versões antigas do DaVinci Resolve aprimorado (correção de bug)\n3. Corrigido o bug de carregamento em partes de arquivos R3D com mais de 2 GB\n4. Adicionado o formato Protobuf\n5. Corrigidos outros bugs"
+      },
+      "recommended": true
+    },
+    {
       "version": "1.7.0-ni.179",
       "tag": "run-46569204522",
       "published_at": "2026-12-01T05:44:17Z",
