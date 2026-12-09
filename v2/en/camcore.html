@@ -2,32 +2,43 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CamCore — NiYien</title>
-<meta name="description" content="CamCore: desktop tool for installing and managing in-camera plugins on supported cameras, for Windows and macOS.">
+<title>CamCore — Plugins, Inside Your Camera</title>
+<meta name="description" content="CamCore: native in-camera plugin platform. Unlock new capabilities inside your camera and revert to stock anytime. Available for Windows and macOS.">
 <link rel="icon" href="../shared/img/niyien-logo.png">
-<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/style.css?v=plugins-20261108">
 <style>
-  .dl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; max-width: 640px; margin: 40px auto 0; }
-  .dl-card { padding: 44px 20px 34px; display: flex; flex-direction: column; align-items: center; text-align: center; }
-  .dl-icon { height: 84px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
-  .dl-icon svg { width: 74px; height: 74px; }
-  .dl-name { font-size: 21px; font-weight: 700; color: var(--ink); }
-  .dl-ver { min-height: 2.4em; margin-top: 8px; margin-bottom: 24px; font-size: 15px; color: var(--muted); }
-  .dl-btn { margin-top: 0; padding: 12px 14px; width: 100%; max-width: 210px; font-size: 16px; }
-  .cc-support { max-width: 780px; margin: 40px auto 0; padding: 28px 30px; }
-  .cc-support h2 { font-size: 18px; font-weight: 700; color: var(--ink); margin: 0 0 16px; }
-  .cc-table { width: 100%; border-collapse: collapse; font-size: 14.5px; text-align: left; }
-  .cc-table th { color: var(--muted); font-weight: 600; padding: 0 12px 10px 0; border-bottom: 1px solid rgba(17,24,39,.08); }
-  .cc-table td { color: var(--ink); padding: 14px 12px 4px 0; vertical-align: top; line-height: 1.6; }
-  .cc-table td:nth-child(2) { white-space: nowrap; color: var(--muted); }
-  .cc-features { margin: 0; padding-left: 18px; }
-  .cc-features li { margin-bottom: 4px; }
-  @media (max-width: 640px) {
-    .dl-grid { grid-template-columns: 1fr; }
-    .cc-support { padding: 22px 18px; }
-    .cc-table, .cc-table thead, .cc-table tbody, .cc-table tr, .cc-table td { display: block; width: 100%; }
-    .cc-table thead { display: none; }
-    .cc-table td { padding: 4px 0; }
+  .cc-hero { padding: 84px 0 76px; text-align: center; }
+  .cc-hero .lead { max-width: 720px; margin: 18px auto 0; }
+  .cc-dl-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px; max-width: 720px; margin: 44px auto 0; text-align: left;
+  }
+  .cc-dl-card {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 20px 22px;
+  }
+  .cc-dl-meta { display: flex; align-items: center; gap: 14px; min-width: 0; }
+  .cc-dl-icon {
+    width: 48px; height: 48px; flex-shrink: 0; border-radius: 12px;
+    background: linear-gradient(145deg, var(--brand-ghost), #fff);
+    border: 1px solid rgba(22,93,255,.16);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .cc-dl-icon svg { width: 24px; height: 24px; }
+  .cc-dl-name { font-size: 18px; font-weight: 700; color: var(--ink); line-height: 1.3; }
+  .cc-dl-ver { font-size: 13.5px; color: var(--muted); line-height: 1.4; margin-top: 2px; }
+  .cc-dl-btn { flex-shrink: 0; padding: 10px 22px; font-size: 15px; }
+  .cc-support-section { border-top: 1px solid var(--line); }
+  .cc-camera-heading { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .cc-camera-tag {
+    display: inline-flex; align-items: center; padding: 3px 11px; border-radius: 99px;
+    background: var(--brand-ghost); color: var(--brand);
+    font-size: 12.5px; font-weight: 600; letter-spacing: .3px;
+  }
+  .site-footer { margin-top: 0; }
+  @media (max-width: 720px) {
+    .cc-hero { padding: 60px 0 56px; }
+    .cc-dl-grid { grid-template-columns: 1fr; max-width: 420px; margin-top: 32px; }
   }
 </style>
 </head>
@@ -35,54 +46,58 @@
 <div class="nav-mount"></div>
 
 <main>
-<div class="page-head"><div class="container">
-  <div class="eyebrow">CAMCORE</div>
-  <h1 class="h2">Download CamCore</h1>
-  <p class="lead">A desktop tool for installing and managing in-camera plugins on supported cameras, with official firmware revert anytime.</p>
-</div></div>
+<header class="section hero-ambient cc-hero">
+  <div class="container">
+    <div class="eyebrow">CAMCORE</div>
+    <h1 class="h1" style="margin-top:18px">Plugins, Inside Your Camera</h1>
+    <p class="lead">Run native plugins directly in-camera. Unlock new capabilities and revert to stock anytime.</p>
 
-<div class="container" style="padding-bottom:64px">
-  <div class="dl-grid">
-    <div class="card dl-card">
-      <span class="dl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M3 5.5 10.5 4.4v7.1H3zM3 12.5h7.5v7.1L3 18.5zM11.5 4.2 21 3v8.5h-9.5zM11.5 12.5H21V21l-9.5-1.2z"/></svg></span>
-      <h3 class="dl-name">Windows</h3>
-      <p class="dl-ver" id="verWindows">Fetching version…</p>
-      <a class="btn dl-btn" href="#" id="btnWindows" data-platform="windows">Download</a>
-    </div>
-    <div class="card dl-card">
-      <span class="dl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111827" d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.6-3.6zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.2 1.9-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg></span>
-      <h3 class="dl-name">macOS</h3>
-      <p class="dl-ver" id="verMacos">Fetching version…</p>
-      <a class="btn dl-btn" href="#" id="btnMacos" data-platform="macos">Download</a>
+    <div class="cc-dl-grid">
+      <div class="card cc-dl-card">
+        <div class="cc-dl-meta">
+          <span class="cc-dl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M3 5.5 10.5 4.4v7.1H3zM3 12.5h7.5v7.1L3 18.5zM11.5 4.2 21 3v8.5h-9.5zM11.5 12.5H21V21l-9.5-1.2z"/></svg></span>
+          <div>
+            <div class="cc-dl-name">Windows</div>
+            <div class="cc-dl-ver" id="verWindows">Fetching version…</div>
+          </div>
+        </div>
+        <a class="btn cc-dl-btn" href="#" id="btnWindows" data-platform="windows">Download</a>
+      </div>
+
+      <div class="card cc-dl-card">
+        <div class="cc-dl-meta">
+          <span class="cc-dl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111827" d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.6-3.6zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.2 1.9-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg></span>
+          <div>
+            <div class="cc-dl-name">macOS</div>
+            <div class="cc-dl-ver" id="verMacos">Fetching version…</div>
+          </div>
+        </div>
+        <a class="btn cc-dl-btn" href="#" id="btnMacos" data-platform="macos">Download</a>
+      </div>
     </div>
   </div>
+</header>
 
-  <div class="card cc-support">
-    <h2>Supported Cameras &amp; Features</h2>
-    <table class="cc-table">
-      <thead>
-        <tr>
-          <th>Camera</th>
-          <th>Firmware</th>
-          <th>Supported Features</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Panasonic LUMIX DC-S5</strong></td>
-          <td>V2.90</td>
-          <td>
-            <ul class="cc-features">
-              <li>In-camera 3-axis gyro capture &amp; MP4 sync muxing (compatible with NiYien Gyroflow)</li>
-              <li>Wide-angle focal length correction &amp; E-Stab metadata recording</li>
-              <li>Safe Mode (non-flashing trial) &amp; Permanent Install, with official firmware revert anytime</li>
-            </ul>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+<section class="section section-alt cc-support-section" aria-labelledby="support-title">
+  <div class="container">
+    <div class="plugin-feature">
+      <div class="plugin-copy">
+        <p class="plugin-label">Supported Camera &amp; Features</p>
+        <div class="cc-camera-heading">
+          <h2 class="h2" id="support-title">LUMIX S5</h2>
+          <span class="cc-camera-tag">Supported</span>
+        </div>
+        <p>Install native plugins in minutes without changing how you shoot. More cameras and plugins are on the way.</p>
+      </div>
+      <ul class="plugin-editors" aria-label="Supported features for LUMIX S5">
+        <li><strong>In-Camera Gyro</strong><span>Synced directly into MP4</span></li>
+        <li><strong>Lens Telemetry</strong><span>Wide-angle focal &amp; E-Stab data</span></li>
+        <li><strong>Dual Modes</strong><span>Try safely or auto-start</span></li>
+        <li><strong>Stock Revert</strong><span>Restore stock firmware anytime</span></li>
+      </ul>
+    </div>
   </div>
-</div>
+</section>
 </main>
 
 <div id="downloadModal" class="download-modal" role="dialog" aria-modal="true" aria-labelledby="downloadModalTitle" hidden>
