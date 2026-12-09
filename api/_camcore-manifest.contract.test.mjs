@@ -15,7 +15,7 @@ const VALID_PUB_HEX =
 const VALID_KEY_ID = "ed25519:56475aa75463474c";
 
 async function importCamCoreManifest() {
-  const source = readFileSync(join(here, "camcore-manifest.js"), "utf8")
+  const source = readFileSync(join(here, "_camcore-manifest.js"), "utf8")
     .replace(
       'import { getGeo } from "./_geo";',
       `async function getGeo(req, options = {}) {
@@ -387,7 +387,9 @@ describe("CamCore independent cloud manifest endpoint", () => {
 
   it("is protected against CDN geo-leak caching in vercel.json", () => {
     const vercel = JSON.parse(readFileSync(join(here, "..", "vercel.json"), "utf8"));
-    assert.ok(vercel.functions["api/camcore-manifest.js"], "vercel.json must configure api/camcore-manifest.js");
+    assert.ok(vercel.functions["api/manifest.js"], "vercel.json must configure api/manifest.js");
+    const rw = (vercel.rewrites || []).find((item) => item.source === "/api/camcore-manifest");
+    assert.equal(rw?.destination, "/api/manifest?component=camcore", "vercel.json must route /api/camcore-manifest via /api/manifest");
     const hdr = vercel.headers.find((item) => item.source === "/api/camcore-manifest");
     assert.ok(hdr, "vercel.json must define no-store CDN headers for /api/camcore-manifest");
     const map = Object.fromEntries(hdr.headers.map((h) => [h.key, h.value]));

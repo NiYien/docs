@@ -8,9 +8,6 @@
     },
     "api/manifest.js": {
       "maxDuration": 30
-    },
-    "api/camcore-manifest.js": {
-      "maxDuration": 30
     }
   },
   "headers": [
@@ -309,6 +306,10 @@
     {
       "source": "/api/testflight",
       "destination": "/api/manifest?component=testflight"
+    },
+    {
+      "source": "/api/camcore-manifest",
+      "destination": "/api/manifest?component=camcore"
     },
     {
       "source": "/api/download/app/([^/]+)/(.+)",
