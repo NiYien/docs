@@ -9,20 +9,20 @@
 
   var T = {
     zh: {
-      nav: [['home','index.html','首页'],['tutorials','tutorials.html','教程'],['download','download.html','下载'],['specs','specs.html','技术参数'],['faq','faq.html','常见问题'],['cameras','cameras.html','相机支持列表']],
+      nav: [['home','index.html','首页'],['tutorials','tutorials.html','教程'],['download','download.html','下载'],['camcore','camcore.html','CamCore'],['specs','specs.html','技术参数'],['faq','faq.html','常见问题'],['cameras','cameras.html','相机支持列表']],
       langLabel: 'EN', langTarget: '../en/',
       fCols: [
-        ['产品', [['下载','download.html'],['技术参数','specs.html'],['更新日志','/changelog/index.html?lang=zh']]],
+        ['产品', [['下载','download.html'],['CamCore','camcore.html'],['技术参数','specs.html'],['更新日志','/changelog/index.html?lang=zh']]],
         ['支持', [['教程','tutorials.html'],['常见问题','faq.html'],['相机设置','/advanced_usage/zh/Camera_Settings.html']]],
         ['社区', [['微信交流群','faq.html#community'],['联系我们','faq.html#contact']]]
       ],
       copyright: '© 2026 NiYien · 每一帧，都稳定'
     },
     en: {
-      nav: [['home','index.html','Home'],['tutorials','tutorials.html','Tutorials'],['download','download.html','Download'],['specs','specs.html','Tech Specs'],['faq','faq.html','FAQ'],['cameras','cameras.html','Cameras']],
+      nav: [['home','index.html','Home'],['tutorials','tutorials.html','Tutorials'],['download','download.html','Download'],['camcore','camcore.html','CamCore'],['specs','specs.html','Tech Specs'],['faq','faq.html','FAQ'],['cameras','cameras.html','Cameras']],
       langLabel: '中文', langTarget: '../zh/',
       fCols: [
-        ['Product', [['Download','download.html'],['Tech Specs','specs.html'],['Changelog','/changelog/index.html?lang=en']]],
+        ['Product', [['Download','download.html'],['CamCore','camcore.html'],['Tech Specs','specs.html'],['Changelog','/changelog/index.html?lang=en']]],
         ['Support', [['Tutorials','tutorials.html'],['FAQ','faq.html'],['Camera Settings','/advanced_usage/en/Camera_Settings.html']]],
         ['Community', [['Discord','https://discord.com/invite/dyna2DtqEA'],['Contact','faq.html#contact']]]
       ],

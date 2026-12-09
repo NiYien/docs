@@ -8,11 +8,31 @@
     },
     "api/manifest.js": {
       "maxDuration": 30
+    },
+    "api/camcore-manifest.js": {
+      "maxDuration": 30
     }
   },
   "headers": [
     {
       "source": "/api/manifest",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, max-age=300"
+        },
+        {
+          "key": "Vercel-CDN-Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "CDN-Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/api/camcore-manifest",
       "headers": [
         {
           "key": "Cache-Control",

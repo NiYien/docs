@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下载 CamCore — NiYien</title>
+<meta name="description" content="下载 CamCore 桌面安装器（支持 Windows 与 macOS 通用版），为 Panasonic LUMIX DC-S5 安装相机陀螺仪防抖插件并随时更新扩展插件。">
+<link rel="icon" href="../shared/img/niyien-logo.png">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+  .cc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; max-width: 780px; margin: 40px auto 0; }
+  .cc-card { padding: 44px 28px 34px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .cc-icon { height: 84px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+  .cc-icon svg { width: 74px; height: 74px; }
+  .cc-name { font-size: 22px; font-weight: 700; color: var(--ink); }
+  .cc-sub { margin-top: 6px; font-size: 14px; color: var(--muted); }
+  .cc-ver { min-height: 3.4em; margin-top: 12px; margin-bottom: 22px; font-size: 15px; color: var(--muted); }
+  .cc-btn { margin-top: 0; padding: 12px 16px; width: 100%; max-width: 220px; font-size: 16px; }
+  .cc-meta { margin-top: 16px; font-size: 12.5px; color: var(--muted); word-break: break-all; max-width: 100%; }
+  .cc-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; max-width: 960px; margin: 44px auto 0; }
+  .cc-step { padding: 24px; text-align: left; }
+  .cc-step-num { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 13px; font-weight: 700; margin-bottom: 12px; }
+  .cc-step h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 0 0 8px; }
+  .cc-step p { font-size: 14px; line-height: 1.65; color: var(--muted); margin: 0; }
+  .cc-links { display: flex; gap: 28px; justify-content: center; margin-top: 36px; flex-wrap: wrap; font-size: 15.5px; }
+  @media (max-width: 768px) { .cc-grid, .cc-steps { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body data-page="camcore">
+<div class="nav-mount"></div>
+
+<main>
+<div class="page-head"><div class="container">
+  <div class="eyebrow">CAMCORE</div>
+  <h1 class="h2">下载 CamCore</h1>
+  <p class="lead">为兼容相机安装与管理机内插件。支持安全模式免刷机试用、永久安装、一键恢复官方固件与后续插件在线更新。</p>
+</div></div>
+
+<div class="container" style="padding-bottom:40px">
+  <div class="cc-grid">
+    <div class="card cc-card">
+      <span class="cc-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M3 5.5 10.5 4.4v7.1H3zM3 12.5h7.5v7.1L3 18.5zM11.5 4.2 21 3v8.5h-9.5zM11.5 12.5H21V21l-9.5-1.2z"/></svg></span>
+      <h3 class="cc-name">Windows</h3>
+      <p class="cc-sub">Windows 10 / 11（64 位安装包）</p>
+      <p class="cc-ver" id="verWindows">正在获取版本…</p>
+      <a class="btn cc-btn" href="#" id="btnWindows" data-platform="windows">下载 Windows 版</a>
+      <p class="cc-meta" id="metaWindows"></p>
+    </div>
+    <div class="card cc-card">
+      <span class="cc-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111827" d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.6-3.6zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.2 1.9-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg></span>
+      <h3 class="cc-name">macOS</h3>
+      <p class="cc-sub">Apple Silicon &amp; Intel 通用版（已签名公证 · 免装驱动）</p>
+      <p class="cc-ver" id="verMacos">正在获取版本…</p>
+      <a class="btn cc-btn" href="#" id="btnMacos" data-platform="macos">下载 macOS 版</a>
+      <p class="cc-meta" id="metaMacos"></p>
+    </div>
+  </div>
+
+  <div class="cc-steps">
+    <div class="card cc-step">
+      <span class="cc-step-num">1</span>
+      <h3>安装并连接相机</h3>
+      <p>安装 CamCore 后，按界面图文提示将相机进入刷机模式并连接 USB，软件会自动识别机身并保存安全备份。</p>
+    </div>
+    <div class="card cc-step">
+      <span class="cc-step-num">2</span>
+      <h3>激活并写入 SD 卡</h3>
+      <p>输入激活码即可永久绑定当前机身（后续换电脑或重装软件免码直通），一键写入并校验 SD 卡文件。</p>
+    </div>
+    <div class="card cc-step">
+      <span class="cc-step-num">3</span>
+      <h3>相机加载与后续更新</h3>
+      <p>支持安全模式与永久安装，并可随时恢复官方固件；未来推出新插件时，在「维护」页一键更新到 SD 卡即可获取。</p>
+    </div>
+  </div>
+
+  <p class="cc-links">
+    <a class="link" href="download.html">下载 NiYien 定制版 Gyroflow（用于后期防抖）</a>
+    <a class="link" href="faq.html">常见问题与支持</a>
+  </p>
+</div>
+</main>
+
+<div id="downloadModal" class="download-modal" role="dialog" aria-modal="true" aria-labelledby="downloadModalTitle" hidden>
+  <div class="download-modal-content">
+    <h2 class="download-modal-title" id="downloadModalTitle">确认下载</h2>
+    <p class="download-modal-copy" id="downloadModalCopy">您确定要下载 CamCore 安装器吗？</p>
+    <div class="download-modal-buttons">
+      <button class="btn-outline" type="button" id="downloadCancelBtn">取消</button>
+      <button class="btn" type="button" id="downloadConfirmBtn">确定</button>
+    </div>
+  </div>
+</div>
+
+<div class="footer-mount"></div>
+<script src="../shared/site.js" defer></script>
+<script>
+var MSG = {
+  loading: '正在获取版本…',
+  fail: '版本信息暂不可用',
+  ver: '版本 ',
+  failAlert: '暂时无法获取下载链接，请稍后重试。',
+  sizeUnitMb: ' MB',
+  routeCn: '国内高速线路',
+  routeGlobal: '海外线路',
+  confirmPrefix: '您确定要下载 '
+};
+var downloadModal = document.getElementById('downloadModal');
+var downloadModalCopy = document.getElementById('downloadModalCopy');
+var downloadCancelBtn = document.getElementById('downloadCancelBtn');
+var downloadConfirmBtn = document.getElementById('downloadConfirmBtn');
+var pendingDownloadUrl = '';
+var downloadTrigger = null;
+var cachedManifest = null;
+
+function closeDownloadModal() {
+  downloadModal.hidden = true;
+  pendingDownloadUrl = '';
+  document.body.style.overflow = '';
+  if (downloadTrigger) downloadTrigger.focus();
+  downloadTrigger = null;
+}
+function showDownloadModal(url, label) {
+  pendingDownloadUrl = url;
+  downloadTrigger = document.activeElement;
+  if (downloadModalCopy && label) {
+    downloadModalCopy.textContent = MSG.confirmPrefix + label + ' 吗？';
+  }
+  downloadModal.hidden = false;
+  document.body.style.overflow = 'hidden';
+  downloadCancelBtn.focus();
+}
+downloadCancelBtn.addEventListener('click', closeDownloadModal);
+downloadConfirmBtn.addEventListener('click', function () {
+  var url = pendingDownloadUrl;
+  closeDownloadModal();
+  if (url) window.location.href = url;
+});
+downloadModal.addEventListener('click', function (event) {
+  if (event.target === downloadModal) closeDownloadModal();
+});
+document.addEventListener('keydown', function (event) {
+  if (event.key === 'Escape' && !downloadModal.hidden) closeDownloadModal();
+});
+
+function formatBytesMb(bytes) {
+  var n = Number(bytes);
+  if (!n || n <= 0) return '';
+  return (n / (1024 * 1024)).toFixed(2) + MSG.sizeUnitMb;
+}
+
+function fetchCamCoreManifest() {
+  if (cachedManifest) return Promise.resolve(cachedManifest);
+  return fetch('/api/camcore-manifest')
+    .then(function (r) { if (!r.ok) throw new Error('bad status'); return r.json(); })
+    .then(function (data) { cachedManifest = data; return data; });
+}
+
+function getPlatformEntry(data, platform) {
+  var installer = (data && data.installer) || {};
+  return installer[platform] || null;
+}
+
+fetchCamCoreManifest().then(function (data) {
+  var routeLabel = data && data.region === 'cn' ? MSG.routeCn : MSG.routeGlobal;
+  ['windows', 'macos'].forEach(function (p) {
+    var cap = p.charAt(0).toUpperCase() + p.slice(1);
+    var verEl = document.getElementById('ver' + cap);
+    var metaEl = document.getElementById('meta' + cap);
+    var entry = getPlatformEntry(data, p);
+    if (entry && entry.version) {
+      var sz = formatBytesMb(entry.size);
+      verEl.textContent = MSG.ver + entry.version + (sz ? ' · ' + sz : '');
+      if (metaEl) {
+        metaEl.textContent = routeLabel + (entry.filename ? ' · ' + entry.filename : '');
+      }
+    } else {
+      verEl.textContent = MSG.fail;
+    }
+  });
+}).catch(function () {
+  ['Windows', 'Macos'].forEach(function (cap) {
+    var verEl = document.getElementById('ver' + cap);
+    if (verEl) verEl.textContent = MSG.fail;
+  });
+});
+
+['windows', 'macos'].forEach(function (p) {
+  var cap = p.charAt(0).toUpperCase() + p.slice(1);
+  document.getElementById('btn' + cap).addEventListener('click', function (e) {
+    e.preventDefault();
+    fetchCamCoreManifest().then(function (data) {
+      var entry = getPlatformEntry(data, p);
+      if (!entry || !entry.url) throw new Error('no url');
+      showDownloadModal(entry.url, entry.filename || ('CamCore (' + cap + ')'));
+    }).catch(function () { alert(MSG.failAlert); });
+  });
+});
+</script>
+</body>
+</html>
