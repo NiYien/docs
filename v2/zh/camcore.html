@@ -2,8 +2,8 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>下载 CamCore — NiYien</title>
-<meta name="description" content="下载 CamCore，支持 Windows 与 macOS。">
+<title>CamCore — NiYien</title>
+<meta name="description" content="CamCore：为兼容相机安装与管理机内功能插件的桌面工具，支持 Windows 与 macOS。">
 <link rel="icon" href="../shared/img/niyien-logo.png">
 <link rel="stylesheet" href="../shared/style.css">
 <style>
@@ -14,7 +14,21 @@
   .dl-name { font-size: 21px; font-weight: 700; color: var(--ink); }
   .dl-ver { min-height: 2.4em; margin-top: 8px; margin-bottom: 24px; font-size: 15px; color: var(--muted); }
   .dl-btn { margin-top: 0; padding: 12px 14px; width: 100%; max-width: 210px; font-size: 16px; }
-  @media (max-width: 640px) { .dl-grid { grid-template-columns: 1fr; } }
+  .cc-support { max-width: 780px; margin: 40px auto 0; padding: 28px 30px; }
+  .cc-support h2 { font-size: 18px; font-weight: 700; color: var(--ink); margin: 0 0 16px; }
+  .cc-table { width: 100%; border-collapse: collapse; font-size: 14.5px; text-align: left; }
+  .cc-table th { color: var(--muted); font-weight: 600; padding: 0 12px 10px 0; border-bottom: 1px solid rgba(17,24,39,.08); }
+  .cc-table td { color: var(--ink); padding: 14px 12px 4px 0; vertical-align: top; line-height: 1.6; }
+  .cc-table td:nth-child(2) { white-space: nowrap; color: var(--muted); }
+  .cc-features { margin: 0; padding-left: 18px; }
+  .cc-features li { margin-bottom: 4px; }
+  @media (max-width: 640px) {
+    .dl-grid { grid-template-columns: 1fr; }
+    .cc-support { padding: 22px 18px; }
+    .cc-table, .cc-table thead, .cc-table tbody, .cc-table tr, .cc-table td { display: block; width: 100%; }
+    .cc-table thead { display: none; }
+    .cc-table td { padding: 4px 0; }
+  }
 </style>
 </head>
 <body data-page="camcore">
@@ -24,7 +38,7 @@
 <div class="page-head"><div class="container">
   <div class="eyebrow">CAMCORE</div>
   <h1 class="h2">下载 CamCore</h1>
-  <p class="lead">选择你的平台。</p>
+  <p class="lead">为兼容相机安装与管理机内功能插件的桌面工具，支持随时恢复官方固件。</p>
 </div></div>
 
 <div class="container" style="padding-bottom:64px">
@@ -41,6 +55,32 @@
       <p class="dl-ver" id="verMacos">正在获取版本…</p>
       <a class="btn dl-btn" href="#" id="btnMacos" data-platform="macos">下载</a>
     </div>
+  </div>
+
+  <div class="card cc-support">
+    <h2>当前支持相机与功能</h2>
+    <table class="cc-table">
+      <thead>
+        <tr>
+          <th>支持相机</th>
+          <th>固件版本</th>
+          <th>支持功能</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Panasonic LUMIX DC-S5</strong></td>
+          <td>V2.90</td>
+          <td>
+            <ul class="cc-features">
+              <li>机内三轴陀螺仪实时采集与 MP4 同步封装（适配 NiYien Gyroflow 防抖）</li>
+              <li>广角镜头焦距修正与电子防抖（E-Stab）元数据记录</li>
+              <li>安全模式（免刷机试用）与永久安装（开机自启），随时恢复官方固件</li>
+            </ul>
+          </td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 </div>
 </main>
